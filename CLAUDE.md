@@ -5,6 +5,7 @@
 | Document | Path | Type | Status |
 |---|---|---|---|
 | Feature: Liquipedia Scraper | docs/feat-liquipedia-scraper.md | Feature | In Progress |
+| Feature: Tekken 8 Scraper | docs/feat-tekken8-scraper.md | Feature | In Progress |
 
 > Update this table whenever a doc is added, removed, or changes status.
 > Every `docs/*.md` file must have a corresponding row.
